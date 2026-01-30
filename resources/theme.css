@@ -1,0 +1,87 @@
+/* theme.css */
+
+/* App base */
+.root {
+    -fx-font-family: "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial;
+    -fx-font-size: 13px;
+    -fx-background-color: #F2F2F7;
+}
+
+/* “Card” containers */
+.card {
+    -fx-background-color: rgba(255,255,255,0.92);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: rgba(60,60,67,0.12);
+    -fx-border-width: 1;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.10), 14, 0.25, 0, 4);
+}
+
+/* Headers / ribbon */
+.ribbon {
+    -fx-background-color: rgba(255,255,255,0.88);
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: rgba(60,60,67,0.10);
+    -fx-padding: 10 12;
+}
+
+/* Primary button (iOS blue) */
+.button.primary {
+    -fx-background-color: #007AFF;
+    -fx-text-fill: white;
+    -fx-font-weight: 800;
+    -fx-background-radius: 14;
+    -fx-padding: 8 14;
+}
+.button.primary:hover { -fx-opacity: 0.92; }
+.button.primary:pressed { -fx-opacity: 0.85; }
+
+/* Secondary / ghost */
+.button.ghost {
+    -fx-background-color: transparent;
+    -fx-text-fill: rgba(60,60,67,0.85);
+    -fx-font-weight: 800;
+    -fx-background-radius: 14;
+    -fx-padding: 8 12;
+}
+.button.ghost:hover { -fx-background-color: rgba(60,60,67,0.08); }
+
+/* Toggle buttons for view switching */
+.toggle-button {
+    -fx-background-color: rgba(60,60,67,0.10);
+    -fx-text-fill: rgba(60,60,67,0.90);
+    -fx-font-weight: 800;
+    -fx-background-radius: 14;
+    -fx-padding: 8 12;
+}
+.toggle-button:selected {
+    -fx-background-color: rgba(0,122,255,0.20);
+    -fx-text-fill: #0A84FF;
+}
+
+/* Inputs */
+.text-field, .text-area, .combo-box-base, .date-picker {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-border-color: rgba(60,60,67,0.14);
+    -fx-padding: 8 10;
+}
+.combo-box-popup .list-view {
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+}
+
+/* ListView / TableView cards */
+.list-view, .table-view {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: rgba(60,60,67,0.12);
+}
+
+/* Separators (subtle) */
+.separator *.line {
+    -fx-border-color: rgba(60,60,67,0.18);
+}
